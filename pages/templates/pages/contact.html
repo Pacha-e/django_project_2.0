@@ -1,0 +1,15 @@
+{% extends 'pages/base.html' %}
+{% block title %} {{title}} {% endblock %}
+{% block header_title %} Contact Us {% endblock %}
+{% block content %}
+<div class="container">
+ <div class="row">
+ <div class="col-lg-8">
+ <h3>Contact Information</h3>
+ <p><strong>Email:</strong> <a href="mailto:{{ email }}">{{ email }}</a></p>
+ <p><strong>Address:</strong> {{ address }}</p>
+ <p><strong>Phone:</strong> {{ phone }}</p>
+ </div>
+ </div>
+</div>
+{% endblock %}
