@@ -25,7 +25,13 @@ SECRET_KEY = "django-insecure-yyq*ih-+vkcmho!a+e*g&yayqr=df2h8up6vf)=))kb%&cpq$z
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ["*"]
+
+CSRF_TRUSTED_ORIGINS = [
+    "https://smokeproof-zoe-frumpishly.ngrok-free.dev",
+    "http://127.0.0.1:8000",
+    "http://localhost:8000",
+]
 
 
 # Application definition
